@@ -1,8 +1,8 @@
 import { useState } from "react";
-import { ArrowUpRight, CheckCircle2, Instagram, Linkedin, Mail, Phone, Send } from "lucide-react";
+import { ArrowUpRight, CheckCircle2, Instagram, Linkedin, Mail, MessageCircle, Phone, Send } from "lucide-react";
 import { serviceGroups } from "./siteContent";
 import usePageMeta from "./usePageMeta";
-import { companyEmail, companyPhone, companySocialLinks } from "./companyContact";
+import { companyEmail, companyPhone, companySocialLinks, companyWhatsApp } from "./companyContact";
 
 const CONTACT_ENDPOINT = "https://servicesingear-github-io.onrender.com/submit";
 const emptyForm = {
@@ -107,6 +107,16 @@ export default function ContactPage() {
               <a className="contact-detail" href={companyPhone.href}>
                 <span><Phone size={18} /></span>
                 <span><small>Call us</small><strong>{companyPhone.display}</strong></span>
+                <ArrowUpRight size={16} />
+              </a>
+              <a
+                className="contact-detail contact-whatsapp"
+                href={companyWhatsApp.href}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span><MessageCircle size={18} /></span>
+                <span><small>WhatsApp us</small><strong>{companyWhatsApp.display}</strong></span>
                 <ArrowUpRight size={16} />
               </a>
               <div className="contact-social-links" aria-label="Social media">

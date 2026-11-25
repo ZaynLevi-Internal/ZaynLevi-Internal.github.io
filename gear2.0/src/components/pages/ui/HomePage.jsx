@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowRight, ArrowUpRight, Bot, Cloud, Code2, FileText, GraduationCap, Layers3, Network, Sparkles, Store, Workflow } from "lucide-react";
+import { ArrowDown, ArrowRight, ArrowUpRight, Bot, Cloud, Code2, Factory, FileText, GraduationCap, Layers3, Network, Sparkles, Store, Workflow } from "lucide-react";
 import { Link } from "react-router-dom";
 import Brand from "./Brand";
 import FAQ from "./FAQ";
@@ -87,7 +87,7 @@ export default function HomePage() {
               <div className="dashboard-intro">
                 <span>CONNECTED CAPABILITIES</span>
                 <strong>Technology, working together.</strong>
-                <p>Thoughtful software and systems for real business needs.</p>
+                <p>Software, robotics, and manufacturing connected with practical digital systems.</p>
               </div>
               <div className="dashboard-map">
                 <div className="dashboard-map-line dashboard-line-one" />
@@ -96,10 +96,12 @@ export default function HomePage() {
                 <div className="dashboard-center"><Network size={30} /></div>
                 <div className="dashboard-service dashboard-ai"><Bot size={17} /><span>AI &amp; automation</span></div>
                 <div className="dashboard-service dashboard-cloud"><Cloud size={17} /><span>Cloud solutions</span></div>
+                <div className="dashboard-service dashboard-robotics"><Bot size={17} /><span>Robotics</span></div>
+                <div className="dashboard-service dashboard-manufacturing"><Factory size={17} /><span>Manufacturing</span></div>
                 <div className="dashboard-service dashboard-software"><Code2 size={17} /><span>Custom software</span></div>
                 <div className="dashboard-service dashboard-data"><FileText size={17} /><span>Business systems</span></div>
               </div>
-              <div className="dashboard-footnote"><span>BUILT AROUND YOUR BUSINESS</span><span>01 — 04</span></div>
+              <div className="dashboard-footnote"><span>BUILT AROUND YOUR BUSINESS</span><span>01 — 06</span></div>
             </div>
           </div>
         </div>

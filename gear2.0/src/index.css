@@ -703,6 +703,8 @@ body {
 .dashboard-service svg { color: #67e8f9; }
 .dashboard-ai { top: 17%; left: 5%; }
 .dashboard-cloud { top: 17%; right: 4%; }
+.dashboard-robotics { top: 44%; left: 2%; }
+.dashboard-manufacturing { top: 44%; right: 0; }
 .dashboard-software { right: 8%; bottom: 14%; }
 .dashboard-data { bottom: 13%; left: 5%; }
 
@@ -1041,6 +1043,8 @@ body {
 .contact-detail small { color: #64748b; font-size: 11px; }
 .contact-detail strong { color: #0f172a; font-size: 13px; }
 .contact-detail > svg { color: #075bdb; }
+.contact-whatsapp > span:first-child { color: #16a34a; background: #eafaf0; }
+.contact-whatsapp > svg { color: #16a34a; }
 
 .contact-social-links,
 .footer-social-links {
