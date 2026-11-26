@@ -62,7 +62,7 @@ export default function Navbar() {
             </Link>
           ))}
           {[["Services", serviceMenu], ["Solutions", solutionMenu]].map(([label, items]) => (
-            <details className="nav-dropdown" key={label}>
+            <details className="nav-dropdown" key={label} name="primary-nav-dropdown">
               <summary className={isActive(label === "Services" ? "/services" : "/products") ? "nav-link nav-link-active" : "nav-link"}>
                 {label}<span aria-hidden="true">⌄</span>
               </summary>

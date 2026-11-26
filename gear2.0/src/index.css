@@ -57,52 +57,30 @@ body {
 
 .brand-mark {
   display: block;
-  width: 42px;
-  height: 42px;
+  width: 34px;
+  height: 34px;
   object-fit: contain;
-  filter: brightness(1.55) saturate(1.2);
 }
 
 .brand-copy {
-  display: flex;
-  flex-direction: column;
-  gap: 1px;
   line-height: 1;
 }
 
 .brand-name {
+  color: #fff;
   font-size: 17px;
-  font-weight: 850;
-  letter-spacing: 0.065em;
-}
-
-.brand-name span:first-child {
-  color: #087eff;
-}
-
-.brand-name span:last-child {
-  color: #22d3ee;
-}
-
-.brand-tagline {
-  color: #67e8f9;
-  font-size: 7px;
-  font-weight: 700;
-  letter-spacing: 0.21em;
+  font-weight: 800;
+  letter-spacing: -0.02em;
   white-space: nowrap;
 }
 
 .brand-lockup-footer .brand-mark {
-  width: 50px;
-  height: 50px;
+  width: 40px;
+  height: 40px;
 }
 
 .brand-lockup-footer .brand-name {
-  font-size: 20px;
-}
-
-.brand-lockup-footer .brand-tagline {
-  font-size: 8px;
+  font-size: 19px;
 }
 
 .hero-section {
@@ -359,10 +337,6 @@ body {
 
   .brand-name {
     font-size: 14px;
-  }
-
-  .brand-tagline {
-    font-size: 6px;
   }
 
   .hero-art-canvas {
